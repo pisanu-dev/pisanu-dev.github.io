@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-05",
+  "language": "fr",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Parties du visage",
+      "words": [
+        "Œil",
+        "Oreille",
+        "Nez",
+        "Bouche"
+      ],
+      "explanation": "Ils servent à voir, entendre, sentir ou manger."
+    },
+    {
+      "difficulty": 2,
+      "category": "Dans la trousse",
+      "words": [
+        "Crayon",
+        "Stylo",
+        "Gomme",
+        "Règle"
+      ],
+      "explanation": "On écrit, on efface ou on trace des traits avec ces objets."
+    },
+    {
+      "difficulty": 3,
+      "category": "Unités de longueur",
+      "words": [
+        "Mètre",
+        "Pouce",
+        "Yard",
+        "Mille"
+      ],
+      "explanation": "Ces unités permettent de mesurer une distance."
+    },
+    {
+      "difficulty": 4,
+      "category": "Après coupe",
+      "words": [
+        "Vent",
+        "Papier",
+        "Gorge",
+        "Ongles"
+      ],
+      "explanation": "On place coupe devant pour obtenir quatre noms composés."
+    }
+  ]
+}

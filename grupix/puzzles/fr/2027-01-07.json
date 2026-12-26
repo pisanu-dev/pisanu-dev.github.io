@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-07",
+  "language": "fr",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Sports de balle ou de ballon",
+      "words": [
+        "Football",
+        "Tennis",
+        "Golf",
+        "Rugby"
+      ],
+      "explanation": "Il faut une balle ou un ballon pour jouer."
+    },
+    {
+      "difficulty": 2,
+      "category": "Parties de l’arbre",
+      "words": [
+        "Racine",
+        "Tronc",
+        "Branche",
+        "Feuille"
+      ],
+      "explanation": "Ces structures participent à la croissance de l’arbre."
+    },
+    {
+      "difficulty": 3,
+      "category": "Moyens de paiement",
+      "words": [
+        "Espèces",
+        "Carte",
+        "Chèque",
+        "Virement"
+      ],
+      "explanation": "Ils permettent de régler une facture."
+    },
+    {
+      "difficulty": 4,
+      "category": "Après garde",
+      "words": [
+        "Robe",
+        "Corps",
+        "Manger",
+        "Fou"
+      ],
+      "explanation": "On ajoute garde devant pour former un nom composé."
+    }
+  ]
+}

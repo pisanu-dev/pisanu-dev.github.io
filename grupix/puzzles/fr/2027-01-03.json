@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-03",
+  "language": "fr",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Insectes",
+      "words": [
+        "Fourmi",
+        "Abeille",
+        "Mite",
+        "Mouche"
+      ],
+      "explanation": "À l’âge adulte, ils ont six pattes."
+    },
+    {
+      "difficulty": 2,
+      "category": "Construction",
+      "words": [
+        "Brique",
+        "Acier",
+        "Ciment",
+        "Sable"
+      ],
+      "explanation": "On les emploie pour bâtir des murs ou des fondations."
+    },
+    {
+      "difficulty": 3,
+      "category": "Photographie",
+      "words": [
+        "Objectif",
+        "Flash",
+        "Pellicule",
+        "Trépied"
+      ],
+      "explanation": "Ces accessoires servent à la prise de vue."
+    },
+    {
+      "difficulty": 4,
+      "category": "Après tire",
+      "words": [
+        "Bouchon",
+        "Lait",
+        "Botte",
+        "Ligne"
+      ],
+      "explanation": "Avec tire devant, on obtient des noms composés."
+    }
+  ]
+}

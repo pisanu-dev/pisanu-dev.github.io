@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-03",
+  "language": "en",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Insects",
+      "words": [
+        "Ant",
+        "Bee",
+        "Moth",
+        "Fly"
+      ],
+      "explanation": "As adults they have six legs."
+    },
+    {
+      "difficulty": 2,
+      "category": "Building materials",
+      "words": [
+        "Brick",
+        "Steel",
+        "Cement",
+        "Sand"
+      ],
+      "explanation": "Builders use these in walls or foundations."
+    },
+    {
+      "difficulty": 3,
+      "category": "Photography",
+      "words": [
+        "Lens",
+        "Flash",
+        "Film",
+        "Tripod"
+      ],
+      "explanation": "Photographers use these with a camera."
+    },
+    {
+      "difficulty": 4,
+      "category": "Before light",
+      "words": [
+        "Moon",
+        "Sun",
+        "Star",
+        "Candle"
+      ],
+      "explanation": "Add light at the end to name a kind of illumination."
+    }
+  ]
+}

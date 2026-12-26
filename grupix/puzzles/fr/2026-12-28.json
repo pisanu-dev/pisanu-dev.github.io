@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-28",
+  "language": "fr",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Oiseaux",
+      "words": [
+        "Canard",
+        "Oie",
+        "Corbeau",
+        "Cygne"
+      ],
+      "explanation": "Ils ont des plumes et un bec."
+    },
+    {
+      "difficulty": 2,
+      "category": "Figures planes",
+      "words": [
+        "Cercle",
+        "Carré",
+        "Ovale",
+        "Losange"
+      ],
+      "explanation": "Ces figures fermées ont deux dimensions."
+    },
+    {
+      "difficulty": 3,
+      "category": "Couture",
+      "words": [
+        "Aiguille",
+        "Fil",
+        "Dé",
+        "Épingle"
+      ],
+      "explanation": "On s’en sert pour fixer ou coudre le tissu et protéger le doigt."
+    },
+    {
+      "difficulty": 4,
+      "category": "Après porte",
+      "words": [
+        "Clés",
+        "Monnaie",
+        "Bonheur",
+        "Avions"
+      ],
+      "explanation": "Avec porte devant, on forme quatre noms composés."
+    }
+  ]
+}

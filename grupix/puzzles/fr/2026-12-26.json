@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-26",
+  "language": "fr",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Fruits",
+      "words": [
+        "Poire",
+        "Prune",
+        "Kiwi",
+        "Mangue"
+      ],
+      "explanation": "Ces fruits se dégustent frais."
+    },
+    {
+      "difficulty": 2,
+      "category": "Instruments à cordes",
+      "words": [
+        "Harpe",
+        "Alto",
+        "Banjo",
+        "Violon"
+      ],
+      "explanation": "Le son vient de la vibration des cordes."
+    },
+    {
+      "difficulty": 3,
+      "category": "Éléments d’un livre",
+      "words": [
+        "Dos",
+        "Index",
+        "Préface",
+        "Page"
+      ],
+      "explanation": "On les trouve sur un livre ou à l’intérieur."
+    },
+    {
+      "difficulty": 4,
+      "category": "Objets à dents",
+      "words": [
+        "Peigne",
+        "Scie",
+        "Râteau",
+        "Fourche"
+      ],
+      "explanation": "Leurs pointes portent le nom de dents."
+    }
+  ]
+}

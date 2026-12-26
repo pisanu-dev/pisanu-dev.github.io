@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-03",
+  "language": "es",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Insectos",
+      "words": [
+        "Hormiga",
+        "Abeja",
+        "Polilla",
+        "Mosca"
+      ],
+      "explanation": "De adultos tienen seis patas."
+    },
+    {
+      "difficulty": 2,
+      "category": "Construcción",
+      "words": [
+        "Ladrillo",
+        "Acero",
+        "Cemento",
+        "Arena"
+      ],
+      "explanation": "Se usan para levantar muros o construir cimientos."
+    },
+    {
+      "difficulty": 3,
+      "category": "Fotografía",
+      "words": [
+        "Lente",
+        "Flash",
+        "Película",
+        "Trípode"
+      ],
+      "explanation": "Se usan con una cámara fotográfica."
+    },
+    {
+      "difficulty": 4,
+      "category": "Tras pasa",
+      "words": [
+        "Tiempo",
+        "Manos",
+        "Montañas",
+        "Calles"
+      ],
+      "explanation": "Con pasa delante se forman palabras compuestas."
+    }
+  ]
+}

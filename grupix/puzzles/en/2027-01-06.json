@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-06",
+  "language": "en",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Transport",
+      "words": [
+        "Train",
+        "Boat",
+        "Bus",
+        "Plane"
+      ],
+      "explanation": "All four can carry passengers."
+    },
+    {
+      "difficulty": 2,
+      "category": "Spices",
+      "words": [
+        "Cumin",
+        "Clove",
+        "Pepper",
+        "Nutmeg"
+      ],
+      "explanation": "These season food in small amounts."
+    },
+    {
+      "difficulty": 3,
+      "category": "Punctuation",
+      "words": [
+        "Comma",
+        "Period",
+        "Colon",
+        "Dash"
+      ],
+      "explanation": "These marks organize written sentences."
+    },
+    {
+      "difficulty": 4,
+      "category": "Things with keys",
+      "words": [
+        "Piano",
+        "Lock",
+        "Map",
+        "Keyboard"
+      ],
+      "explanation": "Keys can play notes, open locks, explain symbols or type."
+    }
+  ]
+}

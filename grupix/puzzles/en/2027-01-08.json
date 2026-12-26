@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-08",
+  "language": "en",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Bedding",
+      "words": [
+        "Pillow",
+        "Quilt",
+        "Sheet",
+        "Blanket"
+      ],
+      "explanation": "Arrange these on a bed for sleep."
+    },
+    {
+      "difficulty": 2,
+      "category": "Metals",
+      "words": [
+        "Gold",
+        "Silver",
+        "Copper",
+        "Iron"
+      ],
+      "explanation": "These elements conduct electricity."
+    },
+    {
+      "difficulty": 3,
+      "category": "Changes of state",
+      "words": [
+        "Melt",
+        "Freeze",
+        "Boil",
+        "Condense"
+      ],
+      "explanation": "Matter changes between solid, liquid and gas."
+    },
+    {
+      "difficulty": 4,
+      "category": "Things with tails",
+      "words": [
+        "Kite",
+        "Comet",
+        "Coin",
+        "Cat"
+      ],
+      "explanation": "Look for a streamer, a trail, the reverse side or a furry limb."
+    }
+  ]
+}

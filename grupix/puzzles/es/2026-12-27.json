@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-27",
+  "language": "es",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Colores",
+      "words": [
+        "Rojo",
+        "Verde",
+        "Morado",
+        "Azul"
+      ],
+      "explanation": "Son nombres de colores."
+    },
+    {
+      "difficulty": 2,
+      "category": "En la mesa",
+      "words": [
+        "Plato",
+        "Bol",
+        "Cuchara",
+        "Tenedor"
+      ],
+      "explanation": "Se usan para servir o comer alimentos."
+    },
+    {
+      "difficulty": 3,
+      "category": "Golpes de boxeo",
+      "words": [
+        "Directo",
+        "Gancho",
+        "Jab",
+        "Cruzado"
+      ],
+      "explanation": "Son golpes que se lanzan con los puños en el ring."
+    },
+    {
+      "difficulty": 4,
+      "category": "Tienen ojos",
+      "words": [
+        "Aguja",
+        "Huracán",
+        "Papa",
+        "Puente"
+      ],
+      "explanation": "Se llama ojo al orificio, centro, brote o arco."
+    }
+  ]
+}

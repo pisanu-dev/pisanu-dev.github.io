@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-30",
+  "language": "fr",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Faune marine",
+      "words": [
+        "Baleine",
+        "Requin",
+        "Poulpe",
+        "Raie"
+      ],
+      "explanation": "Ces animaux vivent dans la mer."
+    },
+    {
+      "difficulty": 2,
+      "category": "Outils",
+      "words": [
+        "Marteau",
+        "Scie",
+        "Lime",
+        "Clé"
+      ],
+      "explanation": "Ils servent à clouer, couper, lisser ou serrer."
+    },
+    {
+      "difficulty": 3,
+      "category": "Mouvements de l’eau",
+      "words": [
+        "Couler",
+        "Suinter",
+        "Jaillir",
+        "Gicler"
+      ],
+      "explanation": "Ces verbes décrivent différentes façons dont l’eau se déplace."
+    },
+    {
+      "difficulty": 4,
+      "category": "Ils ont des pieds",
+      "words": [
+        "Table",
+        "Chaise",
+        "Lit",
+        "Verre"
+      ],
+      "explanation": "Leurs supports portent le nom de pieds."
+    }
+  ]
+}

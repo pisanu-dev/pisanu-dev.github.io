@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-27",
+  "language": "fr",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Couleurs",
+      "words": [
+        "Rouge",
+        "Vert",
+        "Violet",
+        "Jaune"
+      ],
+      "explanation": "Ces mots désignent des couleurs."
+    },
+    {
+      "difficulty": 2,
+      "category": "À table",
+      "words": [
+        "Assiette",
+        "Bol",
+        "Plat",
+        "Verre"
+      ],
+      "explanation": "On les sort pour mettre la table."
+    },
+    {
+      "difficulty": 3,
+      "category": "Coups de boxe",
+      "words": [
+        "Direct",
+        "Crochet",
+        "Jab",
+        "Uppercut"
+      ],
+      "explanation": "Un boxeur porte ces coups avec le poing."
+    },
+    {
+      "difficulty": 4,
+      "category": "Ils ont un manche",
+      "words": [
+        "Balai",
+        "Marteau",
+        "Pelle",
+        "Pinceau"
+      ],
+      "explanation": "On les tient par une partie allongée appelée manche."
+    }
+  ]
+}

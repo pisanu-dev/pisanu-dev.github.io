@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-04",
+  "language": "en",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Desserts",
+      "words": [
+        "Cake",
+        "Pie",
+        "Pudding",
+        "Sorbet"
+      ],
+      "explanation": "These sweet dishes can end a meal."
+    },
+    {
+      "difficulty": 2,
+      "category": "Bodies of water",
+      "words": [
+        "Lake",
+        "Pond",
+        "River",
+        "Sea"
+      ],
+      "explanation": "Each is a body of water shown on maps."
+    },
+    {
+      "difficulty": 3,
+      "category": "Silent gestures",
+      "words": [
+        "Wave",
+        "Nod",
+        "Shrug",
+        "Wink"
+      ],
+      "explanation": "Send a message without speaking."
+    },
+    {
+      "difficulty": 4,
+      "category": "Things with blades",
+      "words": [
+        "Knife",
+        "Fan",
+        "Skate",
+        "Razor"
+      ],
+      "explanation": "Each has a flat part called a blade."
+    }
+  ]
+}

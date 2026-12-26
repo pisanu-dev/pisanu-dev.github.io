@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "language": "fr",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Vêtements",
+      "words": [
+        "Chemise",
+        "Jupe",
+        "Robe",
+        "Pantalon"
+      ],
+      "explanation": "Ces habits se rangent dans une armoire."
+    },
+    {
+      "difficulty": 2,
+      "category": "Percussions",
+      "words": [
+        "Tambour",
+        "Gong",
+        "Cymbale",
+        "Timbale"
+      ],
+      "explanation": "On les frappe pour produire un son musical."
+    },
+    {
+      "difficulty": 3,
+      "category": "Sur une carte",
+      "words": [
+        "Échelle",
+        "Légende",
+        "Trajet",
+        "Frontière"
+      ],
+      "explanation": "Ces repères aident à lire une carte géographique."
+    },
+    {
+      "difficulty": 4,
+      "category": "Avec une couronne",
+      "words": [
+        "Roi",
+        "Reine",
+        "Dent",
+        "Montre"
+      ],
+      "explanation": "La couronne est un bijou, une partie de la dent ou un bouton de réglage."
+    }
+  ]
+}

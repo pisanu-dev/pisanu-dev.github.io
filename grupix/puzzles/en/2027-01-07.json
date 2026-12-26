@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-07",
+  "language": "en",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Ball sports",
+      "words": [
+        "Soccer",
+        "Tennis",
+        "Golf",
+        "Rugby"
+      ],
+      "explanation": "Each sport requires a ball."
+    },
+    {
+      "difficulty": 2,
+      "category": "Tree parts",
+      "words": [
+        "Root",
+        "Trunk",
+        "Branch",
+        "Leaf"
+      ],
+      "explanation": "These structures help a tree grow."
+    },
+    {
+      "difficulty": 3,
+      "category": "Ways to pay",
+      "words": [
+        "Cash",
+        "Card",
+        "Check",
+        "Transfer"
+      ],
+      "explanation": "Use one of these to settle a bill."
+    },
+    {
+      "difficulty": 4,
+      "category": "After fire",
+      "words": [
+        "Fly",
+        "Place",
+        "Wood",
+        "Work"
+      ],
+      "explanation": "Add fire in front to make a compound noun."
+    }
+  ]
+}

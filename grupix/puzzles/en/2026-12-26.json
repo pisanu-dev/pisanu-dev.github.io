@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-26",
+  "language": "en",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Fruit",
+      "words": [
+        "Pear",
+        "Plum",
+        "Kiwi",
+        "Mango"
+      ],
+      "explanation": "Each grows from a flower and is eaten fresh."
+    },
+    {
+      "difficulty": 2,
+      "category": "String instruments",
+      "words": [
+        "Harp",
+        "Viola",
+        "Cello",
+        "Banjo"
+      ],
+      "explanation": "Vibrating strings make the sound."
+    },
+    {
+      "difficulty": 3,
+      "category": "Parts of a book",
+      "words": [
+        "Spine",
+        "Cover",
+        "Index",
+        "Preface"
+      ],
+      "explanation": "Look for these on or inside a printed book."
+    },
+    {
+      "difficulty": 4,
+      "category": "Things with teeth",
+      "words": [
+        "Comb",
+        "Saw",
+        "Gear",
+        "Zipper"
+      ],
+      "explanation": "Each has a row or ring of small teeth."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-31",
+  "language": "fr",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Boissons",
+      "words": [
+        "Thé",
+        "Café",
+        "Lait",
+        "Chocolat"
+      ],
+      "explanation": "Ces boissons se servent chaudes ou froides."
+    },
+    {
+      "difficulty": 2,
+      "category": "Points cardinaux",
+      "words": [
+        "Nord",
+        "Est",
+        "Sud",
+        "Ouest"
+      ],
+      "explanation": "Ce sont les quatre directions principales de la boussole."
+    },
+    {
+      "difficulty": 3,
+      "category": "Postes au football",
+      "words": [
+        "Gardien",
+        "Arrière",
+        "Milieu",
+        "Avant"
+      ],
+      "explanation": "Ces joueurs occupent différents postes sur le terrain."
+    },
+    {
+      "difficulty": 4,
+      "category": "Après casse",
+      "words": [
+        "Noix",
+        "Tête",
+        "Croûte",
+        "Cou"
+      ],
+      "explanation": "Le mot casse précède chacun dans un nom composé."
+    }
+  ]
+}

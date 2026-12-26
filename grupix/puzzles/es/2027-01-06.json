@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-06",
+  "language": "es",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Transporte",
+      "words": [
+        "Tren",
+        "Barco",
+        "Autobús",
+        "Avión"
+      ],
+      "explanation": "Estos vehículos transportan pasajeros."
+    },
+    {
+      "difficulty": 2,
+      "category": "Especias",
+      "words": [
+        "Comino",
+        "Clavo",
+        "Pimienta",
+        "Canela"
+      ],
+      "explanation": "Aportan aroma y sabor a los platos."
+    },
+    {
+      "difficulty": 3,
+      "category": "Signos ortográficos",
+      "words": [
+        "Coma",
+        "Punto",
+        "Guion",
+        "Raya"
+      ],
+      "explanation": "Son signos que se usan para organizar el texto."
+    },
+    {
+      "difficulty": 4,
+      "category": "Tienen teclas",
+      "words": [
+        "Piano",
+        "Órgano",
+        "Acordeón",
+        "Teclado"
+      ],
+      "explanation": "Se pulsan sus teclas para tocar música o escribir."
+    }
+  ]
+}

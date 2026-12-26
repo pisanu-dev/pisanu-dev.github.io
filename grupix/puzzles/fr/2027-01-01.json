@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-01",
+  "language": "fr",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Fleurs",
+      "words": [
+        "Rose",
+        "Lys",
+        "Œillet",
+        "Tulipe"
+      ],
+      "explanation": "Ces fleurs entrent dans la composition des bouquets."
+    },
+    {
+      "difficulty": 2,
+      "category": "Pièces de voiture",
+      "words": [
+        "Roue",
+        "Frein",
+        "Capot",
+        "Volant"
+      ],
+      "explanation": "Ces éléments font partie d’une automobile."
+    },
+    {
+      "difficulty": 3,
+      "category": "Cuisson",
+      "words": [
+        "Bouillir",
+        "Frire",
+        "Rôtir",
+        "Griller"
+      ],
+      "explanation": "Ces verbes décrivent une cuisson par la chaleur."
+    },
+    {
+      "difficulty": 4,
+      "category": "Avec une anse",
+      "words": [
+        "Tasse",
+        "Panier",
+        "Seau",
+        "Sac"
+      ],
+      "explanation": "On les soulève en les prenant par l’anse."
+    }
+  ]
+}

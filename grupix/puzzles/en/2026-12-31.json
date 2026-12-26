@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-31",
+  "language": "en",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Drinks",
+      "words": [
+        "Tea",
+        "Coffee",
+        "Milk",
+        "Cocoa"
+      ],
+      "explanation": "Each can be served hot or cold."
+    },
+    {
+      "difficulty": 2,
+      "category": "Cardinal directions",
+      "words": [
+        "North",
+        "East",
+        "South",
+        "West"
+      ],
+      "explanation": "These are the four main compass points."
+    },
+    {
+      "difficulty": 3,
+      "category": "Soccer positions",
+      "words": [
+        "Keeper",
+        "Back",
+        "Midfielder",
+        "Striker"
+      ],
+      "explanation": "These players defend the goal, cover the field or attack."
+    },
+    {
+      "difficulty": 4,
+      "category": "Before ball",
+      "words": [
+        "Foot",
+        "Base",
+        "Basket",
+        "Snow"
+      ],
+      "explanation": "Put ball after each to form a compound word."
+    }
+  ]
+}

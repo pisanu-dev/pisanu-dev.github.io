@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-05",
+  "language": "en",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "On the head",
+      "words": [
+        "Eye",
+        "Ear",
+        "Nose",
+        "Mouth"
+      ],
+      "explanation": "Use these to see, hear, smell or eat."
+    },
+    {
+      "difficulty": 2,
+      "category": "Pencil case",
+      "words": [
+        "Pen",
+        "Pencil",
+        "Eraser",
+        "Ruler"
+      ],
+      "explanation": "Use these to write, erase or draw lines."
+    },
+    {
+      "difficulty": 3,
+      "category": "Length units",
+      "words": [
+        "Meter",
+        "Inch",
+        "Yard",
+        "Mile"
+      ],
+      "explanation": "Each measures a distance."
+    },
+    {
+      "difficulty": 4,
+      "category": "After book",
+      "words": [
+        "Mark",
+        "Shelf",
+        "Worm",
+        "Case"
+      ],
+      "explanation": "Put book first to make a compound word."
+    }
+  ]
+}

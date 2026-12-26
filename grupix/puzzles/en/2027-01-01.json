@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-01",
+  "language": "en",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Flowers",
+      "words": [
+        "Rose",
+        "Lily",
+        "Daisy",
+        "Tulip"
+      ],
+      "explanation": "These blooms are common in bouquets."
+    },
+    {
+      "difficulty": 2,
+      "category": "Car parts",
+      "words": [
+        "Wheel",
+        "Brake",
+        "Hood",
+        "Bumper"
+      ],
+      "explanation": "These parts help a car move, stop or protect it."
+    },
+    {
+      "difficulty": 3,
+      "category": "Cooking methods",
+      "words": [
+        "Boil",
+        "Fry",
+        "Steam",
+        "Grill"
+      ],
+      "explanation": "Each method uses heat to cook food."
+    },
+    {
+      "difficulty": 4,
+      "category": "Things with handles",
+      "words": [
+        "Mug",
+        "Pan",
+        "Door",
+        "Suitcase"
+      ],
+      "explanation": "Grab the handle to lift, turn or pull."
+    }
+  ]
+}

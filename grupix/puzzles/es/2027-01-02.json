@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "language": "es",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Prendas de vestir",
+      "words": [
+        "Camisa",
+        "Falda",
+        "Vestido",
+        "Pantalón"
+      ],
+      "explanation": "Son prendas que se guardan en el armario."
+    },
+    {
+      "difficulty": 2,
+      "category": "Percusión",
+      "words": [
+        "Tambor",
+        "Gong",
+        "Platillo",
+        "Timbal"
+      ],
+      "explanation": "Se golpean para producir un sonido musical."
+    },
+    {
+      "difficulty": 3,
+      "category": "En un mapa",
+      "words": [
+        "Escala",
+        "Leyenda",
+        "Ruta",
+        "Frontera"
+      ],
+      "explanation": "Ayudan a interpretar distancias, símbolos y recorridos."
+    },
+    {
+      "difficulty": 4,
+      "category": "Tienen corona",
+      "words": [
+        "Rey",
+        "Reina",
+        "Diente",
+        "Reloj"
+      ],
+      "explanation": "La corona puede ser una joya, una parte dental o una pieza para ajustar la hora."
+    }
+  ]
+}

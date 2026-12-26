@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-29",
+  "language": "es",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Planetas interiores",
+      "words": [
+        "Mercurio",
+        "Venus",
+        "Tierra",
+        "Marte"
+      ],
+      "explanation": "Son los cuatro planetas más cercanos al Sol."
+    },
+    {
+      "difficulty": 2,
+      "category": "Aseo personal",
+      "words": [
+        "Jabón",
+        "Champú",
+        "Gel",
+        "Peine"
+      ],
+      "explanation": "Sirven para el cuidado del cuerpo o del cabello."
+    },
+    {
+      "difficulty": 3,
+      "category": "Unidades de tiempo",
+      "words": [
+        "Segundo",
+        "Minuto",
+        "Hora",
+        "Día"
+      ],
+      "explanation": "Permiten medir la duración de un suceso."
+    },
+    {
+      "difficulty": 4,
+      "category": "Tienen boca",
+      "words": [
+        "Río",
+        "Cueva",
+        "Botella",
+        "Horno"
+      ],
+      "explanation": "Se llama boca a la abertura o salida de cada uno."
+    }
+  ]
+}

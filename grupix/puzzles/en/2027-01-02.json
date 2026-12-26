@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "language": "en",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Clothes",
+      "words": [
+        "Shirt",
+        "Skirt",
+        "Dress",
+        "Jeans"
+      ],
+      "explanation": "These garments hang in a wardrobe."
+    },
+    {
+      "difficulty": 2,
+      "category": "Percussion",
+      "words": [
+        "Drum",
+        "Gong",
+        "Cymbal",
+        "Chime"
+      ],
+      "explanation": "Strike them to make a musical sound."
+    },
+    {
+      "difficulty": 3,
+      "category": "Map features",
+      "words": [
+        "Scale",
+        "Legend",
+        "Route",
+        "Border"
+      ],
+      "explanation": "These marks or guides help you read a map."
+    },
+    {
+      "difficulty": 4,
+      "category": "Things with rings",
+      "words": [
+        "Tree",
+        "Saturn",
+        "Bell",
+        "Phone"
+      ],
+      "explanation": "Two have visible rings and two make ringing sounds."
+    }
+  ]
+}

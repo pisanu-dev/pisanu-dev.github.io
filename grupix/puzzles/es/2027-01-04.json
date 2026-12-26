@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-04",
+  "language": "es",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Postres",
+      "words": [
+        "Flan",
+        "Tarta",
+        "Pastel",
+        "Sorbete"
+      ],
+      "explanation": "Son platos dulces para terminar una comida."
+    },
+    {
+      "difficulty": 2,
+      "category": "Masas de agua",
+      "words": [
+        "Lago",
+        "Laguna",
+        "Río",
+        "Mar"
+      ],
+      "explanation": "Son extensiones o corrientes de agua."
+    },
+    {
+      "difficulty": 3,
+      "category": "Gestos sin palabras",
+      "words": [
+        "Guiñar",
+        "Asentir",
+        "Saludar",
+        "Señalar"
+      ],
+      "explanation": "Se pueden hacer con los ojos, la cabeza o las manos."
+    },
+    {
+      "difficulty": 4,
+      "category": "Tienen hojas",
+      "words": [
+        "Árbol",
+        "Libro",
+        "Cuchillo",
+        "Puerta"
+      ],
+      "explanation": "Las hojas crecen, se leen, cortan o giran sobre bisagras."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-29",
+  "language": "fr",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Planètes internes",
+      "words": [
+        "Mercure",
+        "Vénus",
+        "Terre",
+        "Mars"
+      ],
+      "explanation": "Ce sont les quatre planètes les plus proches du Soleil."
+    },
+    {
+      "difficulty": 2,
+      "category": "Toilette",
+      "words": [
+        "Savon",
+        "Shampooing",
+        "Gel",
+        "Peigne"
+      ],
+      "explanation": "On les utilise pour le soin du corps ou des cheveux."
+    },
+    {
+      "difficulty": 3,
+      "category": "Unités de temps",
+      "words": [
+        "Seconde",
+        "Minute",
+        "Heure",
+        "Jour"
+      ],
+      "explanation": "Elles servent à mesurer une durée."
+    },
+    {
+      "difficulty": 4,
+      "category": "Ouvertures",
+      "words": [
+        "Goulot",
+        "Entrée",
+        "Orifice",
+        "Issue"
+      ],
+      "explanation": "Ces mots désignent un passage ou une ouverture."
+    }
+  ]
+}

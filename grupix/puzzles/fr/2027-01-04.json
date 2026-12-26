@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-04",
+  "language": "fr",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Desserts",
+      "words": [
+        "Flan",
+        "Tarte",
+        "Mousse",
+        "Sorbet"
+      ],
+      "explanation": "Ces douceurs se servent en fin de repas."
+    },
+    {
+      "difficulty": 2,
+      "category": "Étendues et cours d’eau",
+      "words": [
+        "Lac",
+        "Étang",
+        "Fleuve",
+        "Mer"
+      ],
+      "explanation": "Ces mots désignent des eaux stagnantes ou en mouvement."
+    },
+    {
+      "difficulty": 3,
+      "category": "Gestes sans paroles",
+      "words": [
+        "Saluer",
+        "Montrer",
+        "Acquiescer",
+        "Applaudir"
+      ],
+      "explanation": "On peut faire ces gestes sans parler."
+    },
+    {
+      "difficulty": 4,
+      "category": "Avec des feuilles",
+      "words": [
+        "Arbre",
+        "Cahier",
+        "Classeur",
+        "Livre"
+      ],
+      "explanation": "Les feuilles sont végétales ou en papier."
+    }
+  ]
+}

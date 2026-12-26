@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-06",
+  "language": "fr",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Transports",
+      "words": [
+        "Train",
+        "Bateau",
+        "Bus",
+        "Avion"
+      ],
+      "explanation": "Ces véhicules transportent des passagers."
+    },
+    {
+      "difficulty": 2,
+      "category": "Épices",
+      "words": [
+        "Cumin",
+        "Poivre",
+        "Cannelle",
+        "Muscade"
+      ],
+      "explanation": "Elles parfument les plats en petite quantité."
+    },
+    {
+      "difficulty": 3,
+      "category": "Ponctuation",
+      "words": [
+        "Virgule",
+        "Point",
+        "Tiret",
+        "Guillemets"
+      ],
+      "explanation": "Ces signes structurent les phrases écrites."
+    },
+    {
+      "difficulty": 4,
+      "category": "Avec des touches",
+      "words": [
+        "Piano",
+        "Orgue",
+        "Clavier",
+        "Accordéon"
+      ],
+      "explanation": "On appuie sur les touches pour jouer ou écrire."
+    }
+  ]
+}

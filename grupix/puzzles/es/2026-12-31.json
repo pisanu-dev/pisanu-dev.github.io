@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-31",
+  "language": "es",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Bebidas",
+      "words": [
+        "Té",
+        "Café",
+        "Leche",
+        "Cacao"
+      ],
+      "explanation": "Estas bebidas se pueden servir calientes o frías."
+    },
+    {
+      "difficulty": 2,
+      "category": "Puntos cardinales",
+      "words": [
+        "Norte",
+        "Este",
+        "Sur",
+        "Oeste"
+      ],
+      "explanation": "Son los cuatro rumbos principales de la brújula."
+    },
+    {
+      "difficulty": 3,
+      "category": "Posiciones de fútbol",
+      "words": [
+        "Portero",
+        "Defensa",
+        "Medio",
+        "Delantero"
+      ],
+      "explanation": "Son puestos de los jugadores de un equipo de fútbol."
+    },
+    {
+      "difficulty": 4,
+      "category": "Tienen cuello",
+      "words": [
+        "Camisa",
+        "Botella",
+        "Jirafa",
+        "Cisne"
+      ],
+      "explanation": "El cuello es parte de una prenda, de un envase o del cuerpo."
+    }
+  ]
+}

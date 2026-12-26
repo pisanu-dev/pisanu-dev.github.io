@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-05",
+  "language": "es",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "En la cabeza",
+      "words": [
+        "Ojo",
+        "Oreja",
+        "Nariz",
+        "Boca"
+      ],
+      "explanation": "Sirven para ver, oír, oler o comer."
+    },
+    {
+      "difficulty": 2,
+      "category": "En el estuche",
+      "words": [
+        "Lápiz",
+        "Bolígrafo",
+        "Goma",
+        "Regla"
+      ],
+      "explanation": "Sirven para escribir, borrar o trazar líneas."
+    },
+    {
+      "difficulty": 3,
+      "category": "Medidas de longitud",
+      "words": [
+        "Metro",
+        "Pulgada",
+        "Yarda",
+        "Milla"
+      ],
+      "explanation": "Estas unidades sirven para medir distancias."
+    },
+    {
+      "difficulty": 4,
+      "category": "Tras corta",
+      "words": [
+        "Uñas",
+        "Césped",
+        "Fuegos",
+        "Vientos"
+      ],
+      "explanation": "Al poner corta delante se forman cuatro nombres comunes."
+    }
+  ]
+}

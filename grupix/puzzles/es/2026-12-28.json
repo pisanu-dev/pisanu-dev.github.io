@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-28",
+  "language": "es",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Aves",
+      "words": [
+        "Pato",
+        "Ganso",
+        "Cuervo",
+        "Cisne"
+      ],
+      "explanation": "Tienen plumas y pico."
+    },
+    {
+      "difficulty": 2,
+      "category": "Figuras planas",
+      "words": [
+        "Círculo",
+        "Óvalo",
+        "Cuadrado",
+        "Rombo"
+      ],
+      "explanation": "Son figuras cerradas de dos dimensiones."
+    },
+    {
+      "difficulty": 3,
+      "category": "Costura",
+      "words": [
+        "Aguja",
+        "Hilo",
+        "Dedal",
+        "Alfiler"
+      ],
+      "explanation": "Sirven para sujetar o coser la tela y proteger el dedo."
+    },
+    {
+      "difficulty": 4,
+      "category": "Tras para",
+      "words": [
+        "Sol",
+        "Aguas",
+        "Brisas",
+        "Caídas"
+      ],
+      "explanation": "Con para delante se forman nombres de objetos protectores."
+    }
+  ]
+}

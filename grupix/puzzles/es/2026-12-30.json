@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-30",
+  "language": "es",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Fauna marina",
+      "words": [
+        "Ballena",
+        "Tiburón",
+        "Pulpo",
+        "Raya"
+      ],
+      "explanation": "Estos animales viven en el mar."
+    },
+    {
+      "difficulty": 2,
+      "category": "Herramientas",
+      "words": [
+        "Martillo",
+        "Sierra",
+        "Lima",
+        "Llave"
+      ],
+      "explanation": "Sirven para clavar, cortar, alisar o apretar tuercas."
+    },
+    {
+      "difficulty": 3,
+      "category": "Movimientos del agua",
+      "words": [
+        "Fluir",
+        "Gotear",
+        "Brotar",
+        "Salpicar"
+      ],
+      "explanation": "Son formas en que el agua se desplaza o sale."
+    },
+    {
+      "difficulty": 4,
+      "category": "Tienen patas",
+      "words": [
+        "Mesa",
+        "Silla",
+        "Trípode",
+        "Cama"
+      ],
+      "explanation": "Sus apoyos se llaman patas."
+    }
+  ]
+}

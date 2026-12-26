@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-01",
+  "language": "es",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Flores",
+      "words": [
+        "Rosa",
+        "Lirio",
+        "Clavel",
+        "Tulipán"
+      ],
+      "explanation": "Son flores habituales en los ramos."
+    },
+    {
+      "difficulty": 2,
+      "category": "Partes del coche",
+      "words": [
+        "Rueda",
+        "Freno",
+        "Capó",
+        "Volante"
+      ],
+      "explanation": "Forman parte de un automóvil."
+    },
+    {
+      "difficulty": 3,
+      "category": "Técnicas de cocina",
+      "words": [
+        "Hervir",
+        "Freír",
+        "Asar",
+        "Hornear"
+      ],
+      "explanation": "Son formas de cocinar con calor."
+    },
+    {
+      "difficulty": 4,
+      "category": "Tienen asa",
+      "words": [
+        "Taza",
+        "Olla",
+        "Jarra",
+        "Maleta"
+      ],
+      "explanation": "Se agarran por el asa para levantarlas."
+    }
+  ]
+}

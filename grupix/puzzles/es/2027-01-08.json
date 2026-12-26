@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-08",
+  "language": "es",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Ropa de cama",
+      "words": [
+        "Sábana",
+        "Manta",
+        "Colcha",
+        "Funda"
+      ],
+      "explanation": "Son piezas textiles que se usan en la cama."
+    },
+    {
+      "difficulty": 2,
+      "category": "Metales",
+      "words": [
+        "Oro",
+        "Plata",
+        "Cobre",
+        "Hierro"
+      ],
+      "explanation": "Son elementos que conducen la electricidad."
+    },
+    {
+      "difficulty": 3,
+      "category": "Cambios de estado",
+      "words": [
+        "Fundir",
+        "Congelar",
+        "Hervir",
+        "Condensar"
+      ],
+      "explanation": "La materia pasa de un estado físico a otro."
+    },
+    {
+      "difficulty": 4,
+      "category": "Tienen cola",
+      "words": [
+        "Cometa",
+        "Gato",
+        "Piano",
+        "Vestido"
+      ],
+      "explanation": "La cola puede ser una cinta, una extremidad o una prolongación."
+    }
+  ]
+}

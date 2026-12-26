@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-30",
+  "language": "en",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Sea creatures",
+      "words": [
+        "Whale",
+        "Shark",
+        "Squid",
+        "Ray"
+      ],
+      "explanation": "These animals live in the ocean."
+    },
+    {
+      "difficulty": 2,
+      "category": "Hand tools",
+      "words": [
+        "Hammer",
+        "Saw",
+        "File",
+        "Wrench"
+      ],
+      "explanation": "Use these to drive nails, cut, smooth or turn nuts."
+    },
+    {
+      "difficulty": 3,
+      "category": "Ways water moves",
+      "words": [
+        "Flow",
+        "Seep",
+        "Drip",
+        "Splash"
+      ],
+      "explanation": "These verbs describe moving water."
+    },
+    {
+      "difficulty": 4,
+      "category": "Things with legs",
+      "words": [
+        "Table",
+        "Chair",
+        "Tripod",
+        "Pants"
+      ],
+      "explanation": "Their supports or sections are called legs."
+    }
+  ]
+}

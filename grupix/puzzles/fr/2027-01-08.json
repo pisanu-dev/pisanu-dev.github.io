@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-08",
+  "language": "fr",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Linge de lit",
+      "words": [
+        "Drap",
+        "Housse",
+        "Taie",
+        "Couverture"
+      ],
+      "explanation": "Ces pièces de tissu habillent le lit."
+    },
+    {
+      "difficulty": 2,
+      "category": "Métaux",
+      "words": [
+        "Or",
+        "Argent",
+        "Cuivre",
+        "Fer"
+      ],
+      "explanation": "Ces éléments conduisent l’électricité."
+    },
+    {
+      "difficulty": 3,
+      "category": "Changements d’état",
+      "words": [
+        "Fondre",
+        "Geler",
+        "Bouillir",
+        "Condenser"
+      ],
+      "explanation": "La matière passe d’un état physique à un autre."
+    },
+    {
+      "difficulty": 4,
+      "category": "Avec une queue",
+      "words": [
+        "Comète",
+        "Chat",
+        "Piano",
+        "Cerise"
+      ],
+      "explanation": "La queue désigne une traînée, un appendice, une partie du piano ou une tige."
+    }
+  ]
+}

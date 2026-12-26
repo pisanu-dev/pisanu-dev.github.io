@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-07",
+  "language": "es",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Deportes con pelota",
+      "words": [
+        "Fútbol",
+        "Tenis",
+        "Golf",
+        "Rugby"
+      ],
+      "explanation": "Se juegan con una pelota o un balón."
+    },
+    {
+      "difficulty": 2,
+      "category": "Partes del árbol",
+      "words": [
+        "Raíz",
+        "Tronco",
+        "Rama",
+        "Hoja"
+      ],
+      "explanation": "Son estructuras que ayudan al árbol a crecer."
+    },
+    {
+      "difficulty": 3,
+      "category": "Formas de pago",
+      "words": [
+        "Efectivo",
+        "Tarjeta",
+        "Cheque",
+        "Giro"
+      ],
+      "explanation": "Permiten pagar una compra o una deuda."
+    },
+    {
+      "difficulty": 4,
+      "category": "Tras guarda",
+      "words": [
+        "Bosques",
+        "Espaldas",
+        "Ropa",
+        "Costas"
+      ],
+      "explanation": "Se antepone guarda para formar un nombre compuesto."
+    }
+  ]
+}

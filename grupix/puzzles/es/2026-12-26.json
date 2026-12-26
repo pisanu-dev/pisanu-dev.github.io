@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-26",
+  "language": "es",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Frutas",
+      "words": [
+        "Pera",
+        "Uva",
+        "Mango",
+        "Fresa"
+      ],
+      "explanation": "Son frutas que se comen frescas."
+    },
+    {
+      "difficulty": 2,
+      "category": "Instrumentos de cuerda",
+      "words": [
+        "Arpa",
+        "Viola",
+        "Banjo",
+        "Violín"
+      ],
+      "explanation": "El sonido nace de la vibración de las cuerdas."
+    },
+    {
+      "difficulty": 3,
+      "category": "Partes de un libro",
+      "words": [
+        "Lomo",
+        "Tapa",
+        "Índice",
+        "Prólogo"
+      ],
+      "explanation": "Se encuentran en el exterior o el interior de un libro."
+    },
+    {
+      "difficulty": 4,
+      "category": "Objetos con dientes",
+      "words": [
+        "Peine",
+        "Sierra",
+        "Piñón",
+        "Rastrillo"
+      ],
+      "explanation": "Las púas o salientes se llaman dientes."
+    }
+  ]
+}

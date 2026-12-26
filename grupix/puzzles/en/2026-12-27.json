@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-27",
+  "language": "en",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Colors",
+      "words": [
+        "Red",
+        "Green",
+        "Purple",
+        "Yellow"
+      ],
+      "explanation": "These are names of colors."
+    },
+    {
+      "difficulty": 2,
+      "category": "Tableware",
+      "words": [
+        "Plate",
+        "Bowl",
+        "Spoon",
+        "Fork"
+      ],
+      "explanation": "Set these out for a meal."
+    },
+    {
+      "difficulty": 3,
+      "category": "Boxing punches",
+      "words": [
+        "Jab",
+        "Hook",
+        "Cross",
+        "Uppercut"
+      ],
+      "explanation": "A boxer throws each of these punches."
+    },
+    {
+      "difficulty": 4,
+      "category": "Things with eyes",
+      "words": [
+        "Needle",
+        "Storm",
+        "Potato",
+        "Peacock"
+      ],
+      "explanation": "Look for an eye in the metal, clouds, skin or feathers."
+    }
+  ]
+}

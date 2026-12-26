@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-29",
+  "language": "en",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Inner planets",
+      "words": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Mars"
+      ],
+      "explanation": "These are the four planets closest to the Sun."
+    },
+    {
+      "difficulty": 2,
+      "category": "Toiletries",
+      "words": [
+        "Soap",
+        "Shampoo",
+        "Floss",
+        "Lotion"
+      ],
+      "explanation": "These help care for your skin, hair or teeth."
+    },
+    {
+      "difficulty": 3,
+      "category": "Time units",
+      "words": [
+        "Second",
+        "Minute",
+        "Hour",
+        "Day"
+      ],
+      "explanation": "Use these units to measure duration."
+    },
+    {
+      "difficulty": 4,
+      "category": "Things with mouths",
+      "words": [
+        "River",
+        "Cave",
+        "Bottle",
+        "Volcano"
+      ],
+      "explanation": "Each has an opening called a mouth."
+    }
+  ]
+}

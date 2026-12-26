@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-28",
+  "language": "en",
+  "groups": [
+    {
+      "difficulty": 1,
+      "category": "Birds",
+      "words": [
+        "Duck",
+        "Goose",
+        "Crow",
+        "Swan"
+      ],
+      "explanation": "Each has feathers and a beak."
+    },
+    {
+      "difficulty": 2,
+      "category": "Plane shapes",
+      "words": [
+        "Circle",
+        "Square",
+        "Oval",
+        "Triangle"
+      ],
+      "explanation": "Each is a closed shape in two dimensions."
+    },
+    {
+      "difficulty": 3,
+      "category": "Sewing supplies",
+      "words": [
+        "Needle",
+        "Thread",
+        "Thimble",
+        "Pin"
+      ],
+      "explanation": "These tools and materials help you stitch fabric."
+    },
+    {
+      "difficulty": 4,
+      "category": "After rain",
+      "words": [
+        "Bow",
+        "Coat",
+        "Drop",
+        "Fall"
+      ],
+      "explanation": "Add rain in front to make a single word."
+    }
+  ]
+}
